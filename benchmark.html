@@ -22,7 +22,7 @@
 <body>
 <div class="page">
   <h1>Benchmark</h1>
-  <p class="small">Compares the baseline dynamic search with the precomputed lookup index on response time (Q1) and memory footprint (Q2). It runs over every date in a year (366 dates, including 2/29). The page freezes for several seconds while it runs. For fair comparisons use the same browser on every computer, close other tabs, and run it at least 5 times.</p>
+  <p class="small">Compares the baseline dynamic search with the precomputed lookup index on response time (Q1) and memory footprint (Q2). It runs over every date in a year (366 dates, including 2/29). For fair comparisons use the same browser on every computer, close other tabs, and run it at least 5 times.</p>
 
   <div class="row">
     <label class="field">Device label<input id="label" type="text" value="my-laptop"></label>
@@ -74,7 +74,7 @@ $("run").onclick = async () => {
   };
   const results = await runBenchmark(config, dexNumbers, loadInfo, text => { $("status").textContent = text; });
   show(results);
-  $("status").textContent = "Done. Copy the numbers or take a screenshot for your report, and note the device and browser.";
+  $("status").textContent = "Done.";
   $("run").disabled = false;
 };
 
